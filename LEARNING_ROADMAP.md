@@ -1,7 +1,7 @@
 # K.R. Mangalam University | B.Tech CSE (AI & ML)
 # Six-Semester Learning Roadmap
 
-**Student:** Yash Singla  
+**Student:** Yash   
 **Programme:** B.Tech Computer Science and Engineering (AI & ML)  
 **University:** K.R. Mangalam University  
 **Current Semester:** 1  
