@@ -1,32 +1,27 @@
 # Yash — Developer Portfolio
 
-> B.Tech CSE Student | NorthCap University, Gurugram | Batch 2026-30
+B.Tech CSE Student | K.R. Mangalam University, Gurugram
 
----
+- **Roll Number:** 2601730453
+- **Section:** H
+- **Semester:** 1
 
-## Repository Index
+## Profiles
+- GitHub: https://github.com/yashsingla11
+- LinkedIn: https://www.linkedin.com/in/yash-singla-57bb73451/
+- Portfolio: https://yashsingla11.github.io/DeveloperPortfolio/
 
-| Repository | Description | Tech Stack | Status |
-|------------|-------------|------------|--------|
-| [cse103-lab-LAB3](https://github.com/yashsingla11/cse103-lab-LAB3) | CSE103 lab — Git, APIs, Shell scripting | Git, Python, Bash | Active |
-| [developer-portfolio](https://github.com/yashsingla11/developer-portfolio) | This portfolio index | Markdown | Active |
+## Capstone Repository Structure
+- Linux/ — Q1 Linux work
+- ShellScripts/ — Q2 Bash scripts
+- API/ — Q3 API files
+- Portfolio/ — Q4 resume, roadmap and website
+- Screenshots/ — Lab screenshots
 
----
-
-## Current Skills
-
-Python - Beginner
-
-Linux / Bash - Beginner
-
-Git / GitHub - Beginner
-
----
+## Skills
+- Python — Beginner
+- Linux and Bash — Beginner
+- Git and GitHub — Beginner
 
 ## Learning Roadmap
-
-See [LEARNING_ROADMAP.md](./LEARNING_ROADMAP.md) for my full 6-semester plan.
-
-## Progress Tracker
-
-See [PROGRESS.md](./PROGRESS.md) for coding platform progress.
+See LEARNING_ROADMAP.md for my six-semester learning plan.
