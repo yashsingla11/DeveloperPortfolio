@@ -1,4 +1,4 @@
-# Yash Singla — Developer Portfolio
+# Yash — Developer Portfolio
 
 > B.Tech CSE Student | NorthCap University, Gurugram | Batch 2026-30
 

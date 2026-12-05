@@ -1,6 +1,6 @@
 # Coding Platform Progress Tracker
 
-**Name:** Yash Singla  
+**Name:** Yash  
 **Course:** B.Tech CSE  
 **Semester:** 1
 
